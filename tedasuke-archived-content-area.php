@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Tedasuke Archived Content Area
  * Description:       Keeps old posts and pages in a dedicated archive area: archived content moves under one URL, shows a dated notice, and is locked against edits, with a fingerprint showing its text has not changed since it was archived.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            tedasuke
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TDKACA_VERSION', '1.0.0' );
+define( 'TDKACA_VERSION', '1.0.1' );
 define( 'TDKACA_FILE', __FILE__ );
 define( 'TDKACA_DIR', plugin_dir_path( __FILE__ ) );
 

@@ -4,7 +4,7 @@ Tags: archive, archived content, accessibility, ada, title ii
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,6 +85,9 @@ Its settings and the archived marks are removed. The posts and pages themselves 
 4. The settings screen (Settings → Archived Content).
 
 == Changelog ==
+
+= 1.0.1 =
+* On a multisite network, deleting the plugin now removes its settings and the archived marks from every site, not only from the main site.
 
 = 1.0.0 =
 * First version.
